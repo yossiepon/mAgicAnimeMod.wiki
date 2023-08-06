@@ -4,7 +4,7 @@
 ## v7sh_fix_yossiepon版
 [wiki:v7sh_fix_yossiepon版](v7sh_fix_yossiepon%E7%89%88) のページを参照
 
-### 移行方法
+## 移行方法
 1. mAgicAnime.exe を終了する
 1. mAgicAnime.exe のあるフォルダをバックアップする
 1. エクスプローラで%LOCALAPPDATA%\mAgicAnime を開き、配下のフォルダをすべてバックアップする
